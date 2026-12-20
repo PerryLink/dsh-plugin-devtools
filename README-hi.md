@@ -49,7 +49,6 @@ npx dsh-plugin-dev test .
 
 - GitHub कैनोनिकल है: issues, pull requests, releases।
 - Gitee और GitCode केवल-पढ़ने योग्य कोड मिरर हैं; वहाँ issues या pull requests नहीं हैं।
-- `node scripts/sync-mirrors.mjs` केवल कोड सिंक करता है; मैनुअल `sync-mirrors` वर्कफ़्लो `GITEE_TOKEN` / `GITCODE_TOKEN` सीक्रेट्स उपयोग करता है। यह कभी issues/PRs को नहीं छूता।
 
 ## ENTRY / FLOW / BOOST में स्थान
 

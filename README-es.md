@@ -49,7 +49,6 @@ npx dsh-plugin-dev test .
 
 - GitHub es canónico: issues, pull requests, releases.
 - Gitee y GitCode son espejos de código de solo lectura; allí no hay issues ni pull requests.
-- `node scripts/sync-mirrors.mjs` sincroniza solo código; el workflow manual `sync-mirrors` usa los secretos `GITEE_TOKEN` / `GITCODE_TOKEN`. Nunca toca issues/PRs.
 
 ## Posición bajo ENTRY / FLOW / BOOST
 

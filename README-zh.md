@@ -49,7 +49,6 @@ npx dsh-plugin-dev test .
 
 - GitHub 是规范源：issue、pull request、release 都在那里。
 - Gitee 与 GitCode 是只读代码镜像；不接受 issue 或 pull request。
-- `node scripts/sync-mirrors.mjs` 只同步代码；手动的 `sync-mirrors` 工作流用 `GITEE_TOKEN` / `GITCODE_TOKEN` 两个 secret，且从不碰 issue/PR。
 
 ## 在 ENTRY / FLOW / BOOST 中的位置
 
